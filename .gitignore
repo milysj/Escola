@@ -1,0 +1,13 @@
+//gerar o gitignore
+
+*.class
+*.jar
+*.war
+*.ear
+*.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
